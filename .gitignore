@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# 数据缓存
+backend/data/*.db
+
+# Node
+node_modules/
+frontend/dist/
+
+# 杂项
+.DS_Store
+*.log
